@@ -103,10 +103,15 @@ Défis, quêtes de personnages, grande histoire, combats et éditeur en jeu.
 </td>
 </tr>
 <tr>
-<td colspan="2" align="center" valign="top">
-<a href="https://github.com/SnkStudio/SnkMeubles"><img src="https://raw.githubusercontent.com/SnkStudio/SnkMeubles/main/images/banniere.png" width="60%" alt="SnkMeubles"></a>
+<td width="50%" valign="top">
+<a href="https://github.com/SnkStudio/SnkMeubles"><img src="https://raw.githubusercontent.com/SnkStudio/SnkMeubles/main/images/banniere.png" width="100%" alt="SnkMeubles"></a>
 <h3>🛋️ <a href="https://github.com/SnkStudio/SnkMeubles">SnkMeubles</a></h3>
 81 meubles en 3D à acheter, poser et utiliser, avec leur boutique dessinée.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/SnkStudio/SnkBoss"><img src="https://raw.githubusercontent.com/SnkStudio/SnkBoss/main/images/banniere.png" width="100%" alt="SnkBoss"></a>
+<h3>👹 <a href="https://github.com/SnkStudio/SnkBoss">SnkBoss</a></h3>
+8 boss en 3D à phases, autels, classement, récompenses et bestiaire.
 </td>
 </tr>
 </table>
