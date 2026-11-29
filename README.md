@@ -124,12 +124,19 @@ Défis, quêtes de personnages, grande histoire, combats et éditeur en jeu.
 
 <table>
 <tr>
-<td align="center" valign="top">
-<a href="https://github.com/SnkStudio/SnkOutils"><img src="https://raw.githubusercontent.com/SnkStudio/SnkOutils/main/images/banniere.png" width="70%" alt="SnkStudio Outils"></a>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/SnkStudio/SnkOutils"><img src="https://raw.githubusercontent.com/SnkStudio/SnkOutils/main/images/banniere.png" width="100%" alt="SnkStudio Outils"></a>
 <h3>🛠️ <a href="https://github.com/SnkStudio/SnkOutils">SnkStudio Outils</a></h3>
 Gratuit : menus dessinés, vérificateur de pack, modèles 3D et textes en couleurs, sur ton PC, sans internet.<br><br>
 <b>PC (Windows)</b><br><br>
 <a href="https://github.com/SnkStudio/SnkOutils/releases/latest"><b>⬇️ Télécharger</b></a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/SnkStudio/SnkCreateur"><img src="https://raw.githubusercontent.com/SnkStudio/SnkCreateur/main/images/banniere.png" width="100%" alt="SnkStudio Créateur"></a>
+<h3>🧩 <a href="https://github.com/SnkStudio/SnkCreateur">SnkStudio Créateur</a></h3>
+Gratuit : crée tes plugins Minecraft sans coder, et compile-les en un clic. Java inclus.<br><br>
+<b>PC (Windows)</b><br><br>
+<a href="https://github.com/SnkStudio/SnkCreateur/releases/latest"><b>⬇️ Télécharger</b></a>
 </td>
 </tr>
 </table>
