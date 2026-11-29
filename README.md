@@ -1,12 +1,13 @@
 <p align="center"><img src="images/banniere.png" alt="SnkStudio" width="100%"></p>
 
 <p align="center">
-Salut, moi c'est <b>SnkAlex</b>. Je crée des <b>jeux de survie</b> et des <b>plugins Minecraft</b>.
+Salut, moi c'est <b>SnkAlex</b>. Je crée des <b>jeux de survie</b>, des <b>plugins Minecraft</b> et des <b>outils</b> gratuits.
 </p>
 
 <p align="center">
 <a href="#jeux"><b>🎮 Jeux</b></a> &nbsp;•&nbsp;
 <a href="#plugins"><b>🧩 Plugins Minecraft</b></a> &nbsp;•&nbsp;
+<a href="#outils"><b>🛠️ Outils</b></a> &nbsp;•&nbsp;
 <a href="#contact"><b>📩 Contact</b></a>
 </p>
 
@@ -112,6 +113,23 @@ Défis, quêtes de personnages, grande histoire, combats et éditeur en jeu.
 <a href="https://github.com/SnkStudio/SnkBoss"><img src="https://raw.githubusercontent.com/SnkStudio/SnkBoss/main/images/banniere.png" width="100%" alt="SnkBoss"></a>
 <h3>👹 <a href="https://github.com/SnkStudio/SnkBoss">SnkBoss</a></h3>
 8 boss en 3D à phases, autels, classement, récompenses et bestiaire.
+</td>
+</tr>
+</table>
+
+<br>
+
+<a id="outils"></a>
+<p align="center"><img src="images/titre-outils.png" alt="Outils" width="100%"></p>
+
+<table>
+<tr>
+<td align="center" valign="top">
+<a href="https://github.com/SnkStudio/SnkOutils"><img src="https://raw.githubusercontent.com/SnkStudio/SnkOutils/main/images/banniere.png" width="70%" alt="SnkStudio Outils"></a>
+<h3>🛠️ <a href="https://github.com/SnkStudio/SnkOutils">SnkStudio Outils</a></h3>
+Gratuit : crée tes menus dessinés et vérifie tes packs de ressources, sur ton PC, sans internet.<br><br>
+<b>PC (Windows)</b><br><br>
+<a href="https://github.com/SnkStudio/SnkOutils/releases/latest"><b>⬇️ Télécharger</b></a>
 </td>
 </tr>
 </table>
