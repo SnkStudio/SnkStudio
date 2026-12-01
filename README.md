@@ -115,6 +115,18 @@ Défis, quêtes de personnages, grande histoire, combats et éditeur en jeu.
 8 boss en 3D à phases, autels, classement, récompenses et bestiaire.
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/SnkStudio/SnkPeche"><img src="https://raw.githubusercontent.com/SnkStudio/SnkPeche/main/images/banniere.png" width="100%" alt="SnkPeche"></a>
+<h3>🎣 <a href="https://github.com/SnkStudio/SnkPeche">SnkPeche</a></h3>
+36 poissons à collectionner, combats, carnet, records, concours et trésors.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/SnkStudio/SnkModeration"><img src="https://raw.githubusercontent.com/SnkStudio/SnkModeration/main/images/banniere.png" width="100%" alt="SnkModeration"></a>
+<h3>🛡️ <a href="https://github.com/SnkStudio/SnkModeration">SnkModeration</a></h3>
+Menu des joueurs, gel, inventaires, sanctions, vanish complet, mode staff et signalements.
+</td>
+</tr>
 </table>
 
 <br>
